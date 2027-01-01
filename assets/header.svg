@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Mohit, BinarySoul005">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.55" stop-color="#0f1420"/>
+      <stop offset="1" stop-color="#12101c"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.12" cy="0.1" r="0.7">
+      <stop offset="0" stop-color="#bd93f9" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#bd93f9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.95" cy="0.95" r="0.65">
+      <stop offset="0" stop-color="#8be9fd" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#8be9fd" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff79c6"/>
+      <stop offset="0.5" stop-color="#bd93f9"/>
+      <stop offset="1" stop-color="#8be9fd"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#ffffff" fill-opacity="0.06"/>
+    </pattern>
+    <clipPath id="card">
+      <rect x="0" y="0" width="1280" height="320" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1280" height="320" fill="url(#bg)"/>
+    <rect width="1280" height="320" fill="url(#dots)"/>
+    <rect width="1280" height="320" fill="url(#glowA)"/>
+    <rect width="1280" height="320" fill="url(#glowB)"/>
+    <rect x="0.5" y="0.5" width="1279" height="319" rx="24" fill="none" stroke="#30363d" stroke-opacity="0.8"/>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">
+      <text x="72" y="96" font-size="15" fill="#8be9fd" letter-spacing="3.2">CSE STUDENT · GLA UNIVERSITY, MATHURA</text>
+    </g>
+
+    <text x="70" y="184" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="82" font-weight="800" fill="#f8fafc" letter-spacing="-1">MOHIT</text>
+    <text x="372" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" fill="#ff79c6">@BinarySoul005</text>
+
+    <text x="72" y="238" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" fill="#bd93f9">It's not about typing, it's about thinking.</text>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#6e7681">
+      <text x="72" y="282">FULL-STACK BUILDER</text>
+      <circle cx="252" cy="277" r="2.5" fill="#ff79c6"/>
+      <text x="268" y="282">SEARCH + RANKING</text>
+      <circle cx="436" cy="277" r="2.5" fill="#8be9fd"/>
+      <text x="452" y="282">AUTOMATION</text>
+    </g>
+
+    <g>
+      <rect x="752" y="44" width="468" height="232" rx="16" fill="#0b0f16" fill-opacity="0.92" stroke="#30363d"/>
+      <rect x="752" y="44" width="468" height="40" rx="16" fill="#161b22"/>
+      <rect x="752" y="68" width="468" height="16" fill="#161b22"/>
+      <line x1="752" y1="84" x2="1220" y2="84" stroke="#30363d"/>
+      <circle cx="778" cy="64" r="6" fill="#ff5f56"/>
+      <circle cx="798" cy="64" r="6" fill="#ffbd2e"/>
+      <circle cx="818" cy="64" r="6" fill="#27c93f"/>
+      <text x="1220" y="69" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#6e7681">bash · ~/whoami</text>
+
+      <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15">
+        <text x="778" y="118" fill="#50fa7b">$ <tspan fill="#f8fafc">whoami</tspan></text>
+        <text x="778" y="146" fill="#c9d1d9">mohit · full-stack developer</text>
+
+        <text x="778" y="186" fill="#50fa7b">$ <tspan fill="#f8fafc">ls projects/</tspan></text>
+        <text x="778" y="214" fill="#8be9fd">devseek  pressora  supportflow</text>
+
+        <text x="778" y="250" fill="#50fa7b">$ <tspan fill="#f8fafc">cat focus.txt</tspan></text>
+      </g>
+      <text x="794" y="270" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" fill="#ff79c6">ship it. then make it sharper.</text>
+    </g>
+
+    <rect x="72" y="304" width="1136" height="2" rx="1" fill="url(#accent)" fill-opacity="0.55"/>
+  </g>
+</svg>
