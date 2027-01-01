@@ -34,7 +34,7 @@
     <rect x="0.5" y="0.5" width="1279" height="319" rx="24" fill="none" stroke="#30363d" stroke-opacity="0.8"/>
 
     <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">
-      <text x="72" y="96" font-size="15" fill="#8be9fd" letter-spacing="3.2">CSE STUDENT · GLA UNIVERSITY, MATHURA</text>
+      <text x="72" y="96" font-size="15" fill="#8be9fd" letter-spacing="3.2">FULL-STACK DEVELOPER · MATHURA, INDIA</text>
     </g>
 
     <text x="70" y="184" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="82" font-weight="800" fill="#f8fafc" letter-spacing="-1">MOHIT</text>
@@ -43,11 +43,11 @@
     <text x="72" y="238" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" fill="#bd93f9">It's not about typing, it's about thinking.</text>
 
     <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#6e7681">
-      <text x="72" y="282">FULL-STACK BUILDER</text>
+      <text x="72" y="282">PRODUCT ENGINEERING</text>
       <circle cx="252" cy="277" r="2.5" fill="#ff79c6"/>
       <text x="268" y="282">SEARCH + RANKING</text>
       <circle cx="436" cy="277" r="2.5" fill="#8be9fd"/>
-      <text x="452" y="282">AUTOMATION</text>
+      <text x="452" y="282">AI TOOLS</text>
     </g>
 
     <g>
@@ -64,7 +64,7 @@
         <text x="778" y="118" fill="#50fa7b">$ <tspan fill="#f8fafc">whoami</tspan></text>
         <text x="778" y="146" fill="#c9d1d9">mohit · full-stack developer</text>
 
-        <text x="778" y="186" fill="#50fa7b">$ <tspan fill="#f8fafc">ls projects/</tspan></text>
+        <text x="778" y="186" fill="#50fa7b">$ <tspan fill="#f8fafc">ls work/</tspan></text>
         <text x="778" y="214" fill="#8be9fd">devseek  pressora  supportflow</text>
 
         <text x="778" y="250" fill="#50fa7b">$ <tspan fill="#f8fafc">cat focus.txt</tspan></text>
