@@ -2,32 +2,41 @@
   <img src="assets/header.svg" width="100%" alt="Mohit · BinarySoul005" />
 </div>
 
-<h3 align="center">CSE student at GLA University. I build full-stack apps, search tools and automation.</h3>
+I'm a full-stack developer. I build products end to end: data layer, API, interface and deploy. I like problems with hard constraints, like ranking search results well, keeping tenant data isolated, or pricing a print job to the millimeter.
 
-<p align="center">
-  <a href="https://whos-mohit.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ff79c6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://github.com/BinarySoul005?tab=repositories"><img src="https://img.shields.io/badge/All_repositories-30363d?style=for-the-badge&logo=github&logoColor=white" alt="All repositories" /></a>
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=BinarySoul005.BinarySoul005" alt="Profile visits" />
+**Focus:** search and ranking, multi-tenant SaaS, AI-assisted tools.
+
+<p>
+  <a href="https://whos-mohit.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ff79c6?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://github.com/BinarySoul005?tab=repositories"><img src="https://img.shields.io/badge/Repositories-30363d?style=flat-square&logo=github&logoColor=white" alt="Repositories" /></a>
 </p>
 
-## About me
+## Selected work
 
-- I'm sharpening my full-stack skills and learning DSA.
-- I build tools I want to use, then open the code.
-- I write occasionally.
+### DevSeek · documentation search engine
+[Live](https://devseek-web.vercel.app) · [Source](https://github.com/BinarySoul005/devseek)
 
-## Featured builds
+- Own crawler reads real documentation sites and feeds an inverted index with word positions, stored in a single SQLite file.
+- FastAPI ranking combines BM25, title boost, word proximity, PageRank and synonyms. Every score is explainable through a "Why this result?" view.
+- React UI with exact-phrase search, autocomplete, site filters, typo fixes and pagination. Index rebuilds weekly on GitHub Actions.
 
-| Project | What it does | Links |
-| --- | --- | --- |
-| **DevSeek**<br>`Python` `FastAPI` `React` `SQLite` | A search engine for programming documentation. Its own crawler feeds an inverted index. Ranking mixes BM25, word proximity and PageRank, and a "Why this result?" toggle shows the score. | [Live](https://devseek-web.vercel.app) · [Code](https://github.com/BinarySoul005/devseek) |
-| **Pressora DHP**<br>`TypeScript` `React` `Supabase` | A web-to-print platform for six print divisions. It has live millimeter pricing, an in-browser design tool, CSV variable-data merge and approval-gated production. | [Live](https://pressora-dhp.vercel.app) · [Code](https://github.com/BinarySoul005/Pressora-DHP) |
-| **SupportFlow**<br>`TypeScript` `Prisma` `PostgreSQL` | A multi-tenant support desk where one ticket is the whole conversation. Tenant data is guarded twice, with app scoping and row-level security. Cookie sessions, Zod schemas, unit and end-to-end tests. | [Code](https://github.com/BinarySoul005/SupportFlow) |
-| **Who's Mohit**<br>`JavaScript` `React` | My portfolio site. A neo-brutalist look with a particle field, pointer parallax, bouncy type and a full light and dark theme. | [Live](https://whos-mohit.vercel.app) · [Code](https://github.com/BinarySoul005/whos-mohit) |
+### Pressora DHP · web-to-print platform
+[Live](https://pressora-dhp.vercel.app) · [Source](https://github.com/BinarySoul005/Pressora-DHP)
 
-More builds: [TaskMaster](https://task-master-delta-three.vercel.app) (task boards with AI tag suggestions), [GitHub Graph Painter](https://githubgraphpainter.vercel.app) (draw art on your contribution graph), [LeetCode Plus](https://github.com/BinarySoul005/Leetcode-Plus) (auto-solves problems), and [LockR](https://github.com/BinarySoul005/LockR) (a Kotlin app).
+- Serves six print divisions on one platform, built with React, TypeScript and Supabase.
+- Live millimeter pricing, a constrained browser designer, CSV variable-data merge and approval-gated production.
 
-## Toolbox
+### SupportFlow · multi-tenant support desk
+[Source](https://github.com/BinarySoul005/SupportFlow)
+
+- One ticket is the whole conversation, with no separate thread table to keep in sync.
+- Tenant isolation enforced twice: application scoping plus PostgreSQL row-level security.
+- Server-side cookie sessions for instant revocation, Zod schemas shared by web and API, Prisma, unit tests and Playwright end-to-end tests.
+
+### Also built
+[TaskMaster](https://task-master-delta-three.vercel.app) (task boards with AI tag suggestions) · [Who's Mohit](https://whos-mohit.vercel.app) (portfolio with motion design) · [GitHub Graph Painter](https://githubgraphpainter.vercel.app) (draw art on a contribution graph) · [LockR](https://github.com/BinarySoul005/LockR) (Kotlin app)
+
+## Stack
 
 **Languages**
 
