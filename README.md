@@ -25,7 +25,7 @@
 | **SupportFlow**<br>`TypeScript` `Prisma` `PostgreSQL` | A multi-tenant support desk where one ticket is the whole conversation. Tenant data is guarded twice, with app scoping and row-level security. Cookie sessions, Zod schemas, unit and end-to-end tests. | [Code](https://github.com/BinarySoul005/SupportFlow) |
 | **Who's Mohit**<br>`JavaScript` `React` | My portfolio site. A neo-brutalist look with a particle field, pointer parallax, bouncy type and a full light and dark theme. | [Live](https://whos-mohit.vercel.app) · [Code](https://github.com/BinarySoul005/whos-mohit) |
 
-More builds: [TaskMaster](https://task-master-delta-three.vercel.app) (task boards with AI tag suggestions), [GitHub Graph Painter](https://githubgraphpainter.vercel.app) (draw art on your contribution graph), [LeetCode Plus](https://github.com/BinarySoul005/Leetcode-Plus) (auto-solves problems), and [LockR](https://github.com/BinarySoul005/LockR) (a Kotlin app).
+More builds: [TaskMaster](https://task-master-delta-three.vercel.app) (task boards with AI tag suggestions), [GitHub Graph Painter](https://githubgraphpainter.vercel.app) (draw art on your contribution graph), [LeetCode Plus](https://github.com/BinarySoul005/Leetcode-Plus) (auto-solves problems).
 
 ## Toolbox
 
