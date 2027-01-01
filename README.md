@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/header.svg" width="100%" alt="Mohit · BinarySoul005" />
+  <img src="assets/header.svg?v=2" width="100%" alt="Mohit · BinarySoul005" />
 </div>
 
 I'm a full-stack developer. I build products end to end: data layer, API, interface and deploy. I like problems with hard constraints, like ranking search results well, keeping tenant data isolated, or pricing a print job to the millimeter.
