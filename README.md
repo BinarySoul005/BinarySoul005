@@ -6,11 +6,11 @@
 
 ####
 <div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=Mohit-005.Mohit-005&"  />
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=BinarySoul005.BinarySoul005&"  />
 </div>
 
 ####
-<p align="center"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=Mohit-005" alt="Mohit-005" /></a> </p>
+<p align="center"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=BinarySoul005" alt="BinarySoul005" /></a> </p>
 
 <h2 align="left">About Me:</h2>
 - 🔭 I'm currently working on sharpening my skills<br>
@@ -69,13 +69,13 @@
 
 <h2 align="left">Stats:</h2>
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mohit-005&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Mohit-005&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
+  <img src="https://github-readme-stats.vercel.app/api?username=BinarySoul005&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=BinarySoul005&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&locale=en&hide_border=false" height="150" alt="languages graph"  />
 </div>
 
 ####
 <div align="center">
 <br clear="both">
 
-<img src="https://raw.githubusercontent.com/Mohit-005/Mohit-005/output/snake.svg" alt="Snake animation" />
+<img src="https://raw.githubusercontent.com/BinarySoul005/BinarySoul005/output/snake.svg" alt="Snake animation" />
 </div>
